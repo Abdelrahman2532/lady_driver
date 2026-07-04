@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LadyDriver.Auth.API/LadyDriver.Auth.API.csproj" />
+  <Project Path="LadyDriver.Auth.Application/LadyDriver.Auth.Application.csproj" />
+  <Project Path="LadyDriver.Auth.Domain/LadyDriver.Auth.Domain.csproj" />
+  <Project Path="LadyDriver.Auth.Infrastructure/LadyDriver.Auth.Infrastructure.csproj" />
+  <Project Path="LadyDriver.Auth.Persistence/LadyDriver.Auth.Persistence.csproj" />
+</Solution>
